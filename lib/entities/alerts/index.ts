@@ -117,7 +117,7 @@ export class Alerts {
   }
 
   /**
-   * Unsubscribe the current user to a given alert
+   * Unsubscribe the current user from a given alert
    * @param planIdentifier - Identifier of the target plan
    * @param identifier - Id related to a specific alert
    * @returns {boolean} - True if unsubscribing was successful

@@ -6,7 +6,7 @@ import { toFormUrlEncoded } from "../utils";
 
 /**
  * Retrieves a JWT token from the Raygun API using basic authentication.
- * @class ProxyAuthStrategy
+ * @class BasicAuthStrategy
  * @implements IAuthStrategy
  */
 export class BasicAuthStrategy implements IAuthStrategy {

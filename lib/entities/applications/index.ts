@@ -29,7 +29,7 @@ export class Applications {
   }
 
   /**
-   * Retrieve all applications that matches the specified plan identifier
+   * Retrieve all applications that match the specified plan identifier
    * @param planIdentifier - Identifier of the plan that the application belongs to.
    * @returns All applications on the plan including its relevant information about the app
    */
