@@ -32,7 +32,7 @@ export class Integrations {
   }
 
   /**
-   * Retrieve all integrations that matches the specified plan identifier
+   * Retrieve all integrations that match the specified plan identifier
    * @param planIdentifier - Identifier of the plan that the integration belongs to.
    * @returns All integrations on the plan including its relevant information about the integration
    */

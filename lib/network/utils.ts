@@ -64,7 +64,7 @@ export async function wrapWithErrorHandler<T>(method: () => T): Promise<T | unde
 }
 
 /**
- * Decode a given JWT token to get it's encoded data.
+ * Decode a given JWT token to get its encoded data.
  * @param token JWT token to be decoded
  * @returns an object containing the decoded data from the JWT token
  */
